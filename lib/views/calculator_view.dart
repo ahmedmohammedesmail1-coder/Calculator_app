@@ -180,6 +180,8 @@ class _CalculatorViewState extends State<CalculatorView> {
                         Padding(
                           padding: const EdgeInsets.only(right: 20),
                           child: Text(
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
                             splitTotal.toStringAsFixed(2),
                             style: const TextStyle(
                                 color: Colors.red,
@@ -204,7 +206,9 @@ class _CalculatorViewState extends State<CalculatorView> {
               onUpdateSplitTotal: () => resultSplitTotal(),
             ),
           ),
-          const SizedBox(height: 5,),
+          const SizedBox(
+            height: 5,
+          ),
         ],
       ),
     );
